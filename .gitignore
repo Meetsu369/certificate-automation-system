@@ -1,0 +1,32 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Project Specific
+certificates/*.pdf
+certificates/temp_*.pptx
+scripts/error_log.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (Ignore all except sample)
+data/*
+!data/data.csv

@@ -1,0 +1,5 @@
+pandas
+reportlab
+Pillow
+python-pptx
+pywin32
